@@ -1,5 +1,6 @@
 const allFlakes = [];
 
+
 function createFlakes() {
     let body=document.querySelector("body");
     const flakes = [];
@@ -40,4 +41,10 @@ function fall() {
         f.element.style.transform = `translateY(${f.y}px)`;
     }
     requestAnimationFrame(fall);
+    
+}
+function startSnowing(){
+    document.querySelector("#snow").style.display = "none";
+    document.querySelector("#audio").play();
+    fall();
 }
