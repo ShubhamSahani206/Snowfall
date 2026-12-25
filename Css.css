@@ -12,6 +12,26 @@
     left: 40%;
     z-index: 5;
 }
+#Tree1{
+    height:550px; 
+    left: -325px;
+}
+#Tree2{
+    height:600px;  
+    left: 100px;
+}
+#Tree3{
+    height:200px; 
+    left: 550px;
+}
+#Tree4{
+    height:500px; 
+    left: 700px;
+}
+#Tree5{
+    height:370px; 
+    left: 1140px;
+}
 
 body{
     background: linear-gradient(rgb(26, 26, 110));
@@ -21,3 +41,32 @@ img{
     z-index: 3;
     position: absolute;
 }
+
+@media (max-width:480px) {
+#Tree1{
+    height:300px; 
+    left: -200px;
+}
+#Tree2{
+    height:150px;  
+    left: 50px;
+}
+#Tree3{
+    height:50px; 
+    left: 30px;
+}
+#Tree4{
+    height:95px; 
+    left: 180px;
+}
+#Tree5{
+    height:250px; 
+    left: 225px;
+}
+
+#snow{   
+    padding: 16px 36px;
+    font-size: 12px; 
+    top:40%;
+    left: 35%;    
+}}
