@@ -19,7 +19,7 @@ function createFlakes() {
             border-radius: 50%;
         `;
         
-        flakes.push({ element: flake, y: -Math.random() * window.innerHeight, speed: 0.5 + Math.random() * 1.5 });
+        flakes.push({ element: flake, y: -Math.random() * window.innerHeight, speed: 0.1 + Math.random() * 0.8 });
 
         body.append(flake);
         
