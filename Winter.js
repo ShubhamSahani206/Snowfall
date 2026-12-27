@@ -4,10 +4,10 @@ const allFlakes = [];
 function createFlakes() {
     let body=document.querySelector("body");
     const flakes = [];
-    const count = Math.floor(Math.random() * (30 - 10 + 1)) + 10;
+    const count = Math.floor(Math.random() * (50 - 25 + 1)) + 10;
 
     for (let i = 0; i < count; i++) {
-        const size = 2 + Math.random() * 5;
+        const size = 1.2 + Math.random() * 4;
         const flake = document.createElement("div");
         flake.style.cssText = `
             position: fixed;
